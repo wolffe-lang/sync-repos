@@ -12,7 +12,7 @@
 version = "0.2.42"
 repo = "wolffe-lang/wolf-lang"
 rev = "95e4053fc4cb818e18454057bc5557f75d5571c3"
-version_line = "wolf 0.2.42 (wolfgang, pin 95e4053)"
+version_line = "wolf 0.2.36 (wolfgang, pin 5adf3d9)"
 aarch64-apple-darwin = "0ff7cdd717795bb239622a51078667a46312c2f386656496fc8fb90642c9ef98"
 x86_64-unknown-linux-gnu = "6c4e02cefc1caf58b3fdf53364723ffac6d7be24c57ed6a739f7cf09271d179c"
 aarch64-unknown-linux-gnu = "4fa46005b75e753e364d07ebe65eaba4432e080a486582198801cd1a93d652b0"
