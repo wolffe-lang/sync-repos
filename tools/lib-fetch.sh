@@ -10,7 +10,7 @@
 
 # fetch_url_argv URL OUT: the command, one word a line, so a row reads what runs.
 fetch_url_argv() {
-    printf '%s\n' curl -fsSL --retry 3 --retry-all-errors --retry-delay "${FETCH_RETRY_DELAY:-5}" \
+    printf '%s\n' curl -fsSL --retry 3 --retry-delay "${FETCH_RETRY_DELAY:-5}" \
         --connect-timeout 30 --max-time 600 -o "$2" "$1"
 }
 
