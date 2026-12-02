@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """tools/fetch-toolchain's downloads, retried through a transient error of any kind.
 
-    ci/fetch-retry-test.py
+    tools/fetch-retry-test.py
 
 GitHub has answered a release download with HTTP 618, which curl's --retry does
 not count as transient, so one bad answer ended a toolchain stage. Each row runs
