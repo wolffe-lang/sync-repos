@@ -9,6 +9,7 @@
 # network; the digest decides either way.
 set -eu
 cd "$(dirname "$0")/.."
+. tools/lib-fetch.sh
 
 case "$(uname -s) $(uname -m)" in
     "Linux x86_64") target=x86_64-unknown-linux-gnu ;;
@@ -52,7 +53,7 @@ if [ -n "${SYNC_REPOS_ARCHIVE_DIR:-}" ] && [ -f "$SYNC_REPOS_ARCHIVE_DIR/$base.t
 else
     url="https://github.com/$repo/releases/download/v$version/$base.tar.gz"
     echo "fetch-toolchain: $url"
-    curl -sSfL --retry 3 --retry-delay 5 -o "$tmp/$base.tar.gz" "$url"
+    fetch_url "$url" "$tmp/$base.tar.gz"
 fi
 
 have=$(sha256 "$tmp/$base.tar.gz")
