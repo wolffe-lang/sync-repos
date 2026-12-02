@@ -32,6 +32,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: the toolchain fetch retried through any error (tools/fetch-retry-test.py)
+        run: python3 -I tools/fetch-retry-test.py
+
       - name: the pinned wolf, by digest
         run: tools/fetch-toolchain
 
